@@ -1,0 +1,1 @@
+import{cf as a,cg as o,j as n}from"./index-VSWWq50c.js";function c({data:e}){const t=a(e).context.ytd,s=e.taxes&&t?o(e.taxes,t):[];return s.length?n.jsx("aside",{className:"my-3 rounded border border-amber-400 bg-amber-50 p-4","aria-label":"First tax year review",children:s.map(r=>n.jsx("p",{children:r.message},r.code))}):null}export{c as Y};
